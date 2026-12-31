@@ -1,0 +1,12 @@
+# Local video assets (source inputs and generated catalog)
+input/
+media/
+
+# Build artifacts
+bin/
+/origin
+*.exe
+*.out
+
+# OS files
+.DS_Store
